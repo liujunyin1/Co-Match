@@ -1,4 +1,4 @@
-The paper is currently in the submission stage, and the core code will be released once it's accepted. 
+Code is about to be released
 
 Thanks for your interest!
 
